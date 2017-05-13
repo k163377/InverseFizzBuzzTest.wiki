@@ -1,7 +1,8 @@
 Welcome to the InverseFizzBuzzTest wiki!
 # 概要
 Javaで逆FizzBuzz問題を解くプログラム。
-ただしこのプログラムで出力しているのは連続数の列ではなく、解いた結果の数列の先頭と最後尾。
+ただしこのプログラムで出力しているのは連続数の列ではなく、解いた結果の数列の先頭と最後尾。  
+時間優先で作成したためプログラムのコーディングの質は低め。。。
 
 ## 逆FizzBuzz問題とは
 http://d.hatena.ne.jp/matarillo/20120515/p1  
